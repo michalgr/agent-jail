@@ -1,4 +1,4 @@
-FROM ubuntu:noble
+FROM ubuntu:resolute
 
 # 1. System Dependencies (Base Layer)
 RUN apt update && apt install -y \
