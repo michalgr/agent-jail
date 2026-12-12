@@ -1,6 +1,5 @@
 { pkgs, lib, tmux-config, agents-config, ... }:
 let
-  jules-cli = pkgs.callPackage ./config/pkgs/jules.nix { };
   antigravity-cli = pkgs.callPackage ./config/pkgs/antigravity.nix { };
 in
 {
@@ -43,7 +42,6 @@ in
     uv
     wget
     zip
-    jules-cli
   ];
 
   home.sessionPath = [
