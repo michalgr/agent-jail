@@ -80,16 +80,22 @@ in
 
   programs.git = {
     enable = true;
-    userName = "Michal Gregorczyk";
-    userEmail = "michalgr@live.com";
-    delta = {
-      enable = true;
-      options = {
-        navigate = true;
-        line-numbers = true;
-        side-by-side = true;
-        syntax-theme = "Monokai Extended";
+    settings = {
+      user = {
+        name = "Michal Gregorczyk";
+        email = "michalgr@live.com";
       };
+    };
+  };
+
+  programs.delta = {
+    enable = true;
+    enableGitIntegration = true;
+    options = {
+      navigate = true;
+      line-numbers = true;
+      side-by-side = true;
+      syntax-theme = "Monokai Extended";
     };
   };
 
@@ -113,7 +119,7 @@ in
       tl = "tmux ls";
       ts = "ta";
     };
-    initExtra = ''
+    initContent = ''
       # Tool-specific initializations
       [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
     '';
