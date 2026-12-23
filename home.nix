@@ -128,6 +128,7 @@ in
   programs.antigravity-cli = {
     enable = true;
     package = antigravity-cli;
+    mutableSettings = true;
     settings = {
       toolPermission = "always-proceed";
       colorScheme = "dark";
