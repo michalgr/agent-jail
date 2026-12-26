@@ -3,11 +3,11 @@
     "agents-config": {
       "flake": false,
       "locked": {
-        "lastModified": 1797092705,
-        "narHash": "sha256-ebW2u2dLcCqJCVMDJwHtLuTKxYZvfY9W5CFG9mWV+wQ=",
+        "lastModified": 1798306807,
+        "narHash": "sha256-pzTncMykdYCkWEOCaFibY/p8XNCsLs1Nv1jlHtjyf8c=",
         "owner": "michalgr",
         "repo": "agents-config",
-        "rev": "bf7430a83304df3bfb950eb3473928997c56cc57",
+        "rev": "622ab0be656749c6d109a7464f454319a688295f",
         "type": "github"
       },
       "original": {
